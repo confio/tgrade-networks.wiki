@@ -6,5 +6,11 @@
 
 # Learning Resources
 
+# API Reference
+
+# Tgrade CLI Reference
+
+# Discord
+
 cosmwasm academy
 rust book
