@@ -1,3 +1,5 @@
+# Learn about Tgrade
+
 # Getting up and running with Tgrade
 
 # What do I need?
@@ -10,7 +12,7 @@
 
 # Tgrade CLI Reference
 
-# Discord
+# Community (Discord)
 
 cosmwasm academy
 rust book
