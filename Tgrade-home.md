@@ -1,7 +1,7 @@
 # Tgrade technologies used
-## Rust language for the cosmwasm smart contracts.
-## Typescript with React for the dApp
-## Go Language for the blockchain
+Rust language for the cosmwasm smart contracts.
+Typescript with React for the dApp
+Go Language for the blockchain
 
 # Getting up and running with Tgrade
 
