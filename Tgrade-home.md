@@ -1203,23 +1203,23 @@ Query provides defines the gRPC querier service
 
 
 # Tgrade CLI Reference
-## Generate a new key (address) and add to your keyring
+### Generate a new key (address) and add to your keyring
 
 `tgrade keys add my-key`
 
-## Add key from a seed phrase to your keyring
+### Add key from a seed phrase to your keyring
 
 `tgrade keys add my-other-key --recover`
 
-## Show an address for a key
+### Show an address for a key
 
 `tgrade keys show -a my-key`
 
-## Query an account balance
+### Query an account balance
 
 `tgrade q bank balances tgrade1mdcqr6r3fwxkxwvu5zee7hgpqmhr4a4jm59m3d   --node=https://rpc.internal-12.tgrade.confio.run:443`
 
-## Transfer some tokens
+### Transfer some tokens
 
 `tgrade tx bank send my-other-key tgrade1mdcqr6r3fwxkxwvu5zee7hgpqmhr4a4jm59m3d  10tgd -b block --chain-id=tgrade-internal-12  --node=https://rpc.internal-12.tgrade.confio.run:443 --fees=10000utgd`
 # Community (Discord)
