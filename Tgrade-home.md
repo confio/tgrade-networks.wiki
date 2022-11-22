@@ -3,6 +3,7 @@ Rust language for the [cosmwasm](https://docs.cosmwasm.com/docs/1.0/) smart cont
 Typescript with React for the dApp. \
 Go Language for the blockchain. \
 The [Cosmos SDK](https://github.com/cosmos/cosmos-sdk)
+We have open sourced the Tgrade dapp (written in Typescript using the cosmos-sdk) as a professional example of a front-end API [available here](https://github.com/confio/tgrade-app)
 
 # Getting up and running with Tgrade
 
@@ -14,7 +15,6 @@ The [Cosmos SDK](https://github.com/cosmos/cosmos-sdk)
 
 # API Reference
 <!-- This file is auto-generated. Please do not modify it yourself. -->
-# Protobuf Documentation
 <a name="top"></a>
 
 ## Table of Contents
