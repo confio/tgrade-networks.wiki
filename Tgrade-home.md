@@ -1205,6 +1205,6 @@ Query provides defines the gRPC querier service
 # Tgrade CLI Reference
 
 # Community (Discord)
-
+Join the [Tgrade discord](https://discord.com/invite/wT6HuUA95r) to ask questions or to meet others also building on Tgrade to discuss strategies, best practices etc...
 cosmwasm academy
 rust book
