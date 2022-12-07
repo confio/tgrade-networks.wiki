@@ -6,6 +6,11 @@ We have open sourced the Tgrade dapp (written in Typescript using the [Cosmos SD
 
 # Learning Resources
 If you are comfortable with Rust and want to start writing smart contracts Cosmwasm has an academy that teaches you just that, for free! [check availability here](https://academy.cosmwasm.com/), or just view [the documentation](https://docs.cosmwasm.com/docs/1.0/architecture/smart-contracts/) if you are starting from scratch the best place to learn about the Rust language is reading ["The Book"](https://doc.rust-lang.org/book/)
+
+# Upgrade guide
+
+To upgrade Tgrade please review the following documentation & scripts: [Upgrade Guide](https://github.com/confio/tgrade-app/tree/mauro-scripts/scripts/tgrade)
+
 # API Reference
 <!-- This file is auto-generated. Please do not modify it yourself. -->
 <a name="top"></a>
